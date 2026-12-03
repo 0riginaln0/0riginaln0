@@ -17,10 +17,10 @@ Some interesting things I've worked on so far:
 | [midi-keyboard](https://github.com/0riginaln0/midi-keyboard) `Python`   | BASS. |
 
 Contributions:
-  - [Pragtical](https://github.com/pragtical) code editor
-  - [Revo](https://github.com/if-not-nil/revo) programming language
-  - [Astra](https://github.com/ArkForgeLabs/Astra) runtime environment
-  - [Odin on Exercism](https://github.com/exercism/odin)
+  - [Pragtical](https://github.com/pragtical) code editor.
+  - [Revo](https://github.com/if-not-nil/revo) programming language.
+  - [Astra](https://github.com/ArkForgeLabs/Astra) runtime environment.
+  - [Odin exercises](https://github.com/exercism/odin) on Exercism.
 
 Explorations & learning:
   - [dashboard](https://github.com/0riginaln0/dashboard)
