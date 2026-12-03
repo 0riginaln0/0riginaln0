@@ -16,13 +16,13 @@ Some interesting things I've worked on so far:
 | [phoenix-pubsub](https://github.com/0riginaln0/phoenix-pubsub) `Python` | Asyncio _Phoenix.[PubSub](https://phoenix-pubsub.hexdocs.pm/Phoenix.PubSub.html)-style_ library. |
 | [midi-keyboard](https://github.com/0riginaln0/midi-keyboard) `Python` | BASS. |
 
-- Contributions:
+Contributions:
   - [Pragtical](https://github.com/pragtical) code editor
   - [Revo](https://github.com/if-not-nil/revo) programming language
-  - [Astra](https://github.com/ArkForgeLabs/Astra)
+  - [Astra](https://github.com/ArkForgeLabs/Astra) runtime environment
   - [Odin on Exercism](https://github.com/exercism/odin)
 
-- Explorations & learning:
+Explorations & learning:
   - [dashboard](https://github.com/0riginaln0/dashboard)
   - [odin-enet-tutorial](https://github.com/0riginaln0/odin-enet-tutorial)
   - [c-polymorphism-examples](https://github.com/0riginaln0/c-polymorphism-examples)
