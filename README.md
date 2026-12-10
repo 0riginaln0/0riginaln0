@@ -8,6 +8,7 @@ Some interesting things I've worked on so far:
 | [elevator](https://github.com/0riginaln0/elevator) `Lua`                | Plugin to jump up and down between symbols in the current document. |
 | [frequration.lua](https://gist.github.com/0riginaln0/a2127a7073971e71392eb26e5c5506db) `Lua` | Lacking mental math skills, zoomers use the interactive Lua REPL to calculate time durations and frequencies. |
 | [Astra Trails](https://github.com/0riginaln0/astra-trails) `Lua`        | Self-contained Lua microframework for webdev highly inspired by Clojure. |
+| [Choosh](https://github.com/0riginaln0/choosh) `JS`                     | The worst way to build single-page applications. |
 | [dub.c3](https://gist.github.com/0riginaln0/b849d2878a0215a042fd4f7eceeedb63) `C3` | Routing-tree command-line argument parsing approach. |
 | [cAASM](https://github.com/0riginaln0/caasm) `C`                        | Port of Ruby's _[AASM](https://github.com/aasm/aasm)_ library, preserving its compact DSL. |
 | [bencode](https://github.com/0riginaln0/bencode) `C`                    | Tiny Bencode parsing and validating C library. |
