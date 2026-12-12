@@ -4,7 +4,7 @@ Some interesting things I've worked on so far:
 
 | Project | Description |
 | :--- | :--- |
-| [Choosh](https://github.com/0riginaln0/choosh) `JS`                     | The worst way to build single-page applications. |
+| [Choosh](https://github.com/0riginaln0/choosh) `JS`                     | The worst way to build web applications. |
 | [frequration.lua](https://gist.github.com/0riginaln0/a2127a7073971e71392eb26e5c5506db) `Lua` | Lacking mental math skills, zoomers use the interactive Lua REPL to calculate time durations and frequencies. |
 | [_find](https://github.com/0riginaln0/_find) `Lua`                      | Go-to definition / search plugin. |
 | [elevator](https://github.com/0riginaln0/elevator) `Lua`                | Plugin to jump up and down between symbols in the current document. |
