@@ -10,7 +10,7 @@ Some interesting things I've worked on so far:
 | [elevator](https://github.com/0riginaln0/elevator) `Lua`                | Plugin to jump up and down between symbols in the current document. |
 | [Astra Trails](https://github.com/0riginaln0/astra-trails) `Lua`        | Self-contained Lua microframework for webdev highly inspired by Clojure. |
 | [dub.c3](https://gist.github.com/0riginaln0/b849d2878a0215a042fd4f7eceeedb63) `C3` | Routing-tree command-line argument parsing approach. |
-| [cAASM](https://github.com/0riginaln0/caasm) `C`                        | Port of Ruby's _[AASM](https://github.com/aasm/aasm)_ library, preserving its compact DSL. |
+| [cAASM](https://github.com/0riginaln0/caasm) `C`                        | C99 finite-state machine library in the style of Ruby's _[AASM](https://github.com/aasm/aasm)_. |
 | [bencode](https://github.com/0riginaln0/bencode) `C`                    | Tiny Bencode parsing and validating C library. |
 | [tasks_analysis](https://github.com/0riginaln0/tasks_analysis) `Elixir` | Jira data analytics done in _[Livebook](https://livebook.dev/)_. |
 | [hiccup.revo](https://github.com/0riginaln0/hiccup.revo) `Revo`         | HTML rendering library. |
